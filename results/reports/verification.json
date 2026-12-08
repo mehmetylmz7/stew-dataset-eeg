@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "splits_disjoint_and_complete": {
+      "passed": true
+    },
+    "saved_split_matches_memory": {
+      "passed": true
+    },
+    "split_file_train": {
+      "passed": true
+    },
+    "split_file_validation": {
+      "passed": true
+    },
+    "split_file_test": {
+      "passed": true
+    },
+    "exp1_condition_test_not_in_final_fit": {
+      "passed": true
+    },
+    "exp1_condition_test_not_in_search": {
+      "passed": true
+    },
+    "exp1_condition_search_fit_only_train": {
+      "passed": true
+    },
+    "exp1_condition_selection_only_validation": {
+      "passed": true
+    },
+    "exp1_condition_test_only_test_subjects": {
+      "passed": true
+    },
+    "exp1_condition_svm_lda_identical_test_participants": {
+      "passed": true
+    },
+    "exp1_condition_svm_lda_identical_window_counts": {
+      "passed": true
+    },
+    "exp2a_rating_3class_test_not_in_final_fit": {
+      "passed": true
+    },
+    "exp2a_rating_3class_test_not_in_search": {
+      "passed": true
+    },
+    "exp2a_rating_3class_search_fit_only_train": {
+      "passed": true
+    },
+    "exp2a_rating_3class_selection_only_validation": {
+      "passed": true
+    },
+    "exp2a_rating_3class_test_only_test_subjects": {
+      "passed": true
+    },
+    "exp2a_rating_3class_svm_lda_identical_test_participants": {
+      "passed": true
+    },
+    "exp2a_rating_3class_svm_lda_identical_window_counts": {
+      "passed": true
+    },
+    "exp2b_rating_hi_binary_test_not_in_final_fit": {
+      "passed": true
+    },
+    "exp2b_rating_hi_binary_test_not_in_search": {
+      "passed": true
+    },
+    "exp2b_rating_hi_binary_search_fit_only_train": {
+      "passed": true
+    },
+    "exp2b_rating_hi_binary_selection_only_validation": {
+      "passed": true
+    },
+    "exp2b_rating_hi_binary_test_only_test_subjects": {
+      "passed": true
+    },
+    "exp2b_rating_hi_binary_svm_lda_identical_test_participants": {
+      "passed": true
+    },
+    "exp2b_rating_hi_binary_svm_lda_identical_window_counts": {
+      "passed": true
+    },
+    "expected_output_files_exist": {
+      "passed": true,
+      "missing": []
+    }
+  },
+  "all_passed": true
+}

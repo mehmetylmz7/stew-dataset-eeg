@@ -1,0 +1,4 @@
+split,n_participants,n_recordings,n_windows,recordings_lo,windows_lo,recordings_hi,windows_hi
+train,34,68,2516,34,1258,34,1258
+validation,7,14,518,7,259,7,259
+test,7,14,518,7,259,7,259

@@ -1,0 +1,4 @@
+split,n_participants,n_recordings,n_windows,recordings_puan<=6,windows_puan<=6,recordings_puan>=7,windows_puan>=7
+train,31,31,1147,14,518,17,629
+validation,7,7,259,3,111,4,148
+test,7,7,259,3,111,4,148
